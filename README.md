@@ -21,15 +21,3 @@ An end-to-end fairness audit and explainability case study examining demographic
 | **Reweighing** | 0.7060 | -0.0314 | 0.1178 | 0.9471 | 0.0055 | 0.1178 |
 | **Baseline + EqOdds post-processing** | 0.6560 | -0.0027 | 0.1208 | 0.9945 | 0.1208 | -0.0231 |
 | **Reweighing + EqOdds post-processing** | 0.6860 | -0.0062 | 0.0900 | 0.9891 | 0.0537 | 0.0900 |
-
-## Repository Contents
-- `Case_Study_5_Loan_Bias_Audit.ipynb` — Complete, executed Jupyter notebook with outputs, fairness comparison charts, and SHAP waterfall plots.
-- `requirements.txt` — Python dependencies (`aif360`, `shap`, `scikit-learn`, `pandas`, `numpy`, `matplotlib`).
-
-## Quick Start
-```bash
-pip install -r requirements.txt
-jupyter notebook Case_Study_5_Loan_Bias_Audit.ipynb
-```
-
-> **Note:** The dataset is synthetic and intentionally biased for educational auditing purposes. Results should not be generalized to real-world lending decisions.
